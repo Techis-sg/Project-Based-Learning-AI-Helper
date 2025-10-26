@@ -1,0 +1,5 @@
+{
+  "name": "Project Spark AI",
+  "description": "An AI-powered mentor that generates personalized, real-world project ideas for developers. It provides a complete project brief including PRD, design guides, and learning outcomes, fostering project-based learning without writing any code.",
+  "requestFramePermissions": []
+}
